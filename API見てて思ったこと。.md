@@ -22,6 +22,7 @@
 - 資料もらいました。
     - [Estimote スタートガイド Music Hack Day](http://cl.ly/060e1R132m2B)
     - [Estimote Proximity Content 接近検知コンテンツ](http://cl.ly/272B2m1x0j1V)
+- 30番目のビーコンをもらってリネームしました「30 Kirinsan.org」
 
 ### [対象外] SoundCloud
 - [API](https://developers.soundcloud.com/docs/api/reference#tracks)経由で bpm と key_signature を取得できる。
