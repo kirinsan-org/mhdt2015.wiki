@@ -6,6 +6,7 @@
 - iOS SDKとLibspotify(C)がフルファンクション対応
 - Android APIはフルトラック再生とWebAPIのラッパの併用？
 - [資料](developer.spotify.com)
+- 雰囲気的な要素は[含まれない模様](https://developer.spotify.com/technologies/metadata-api/lookup/)
 
 ### Petitlyric
 - 歌詞から全文検索などできる
@@ -19,4 +20,3 @@
 ### Estimote
 - ビーコン30個レンタルあるらしい。
 - 資料もらいに行ってきます。
-
