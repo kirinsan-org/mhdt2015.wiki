@@ -20,3 +20,6 @@
 ### Estimote
 - ビーコン30個レンタルあるらしい。
 - 資料もらいに行ってきます。
+
+### [対象外] SoundCloud
+- [API](https://developers.soundcloud.com/docs/api/reference#tracks)経由で bpm と key_signature を取得できる。
