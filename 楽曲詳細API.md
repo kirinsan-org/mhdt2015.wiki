@@ -14,12 +14,9 @@ Gracenoteから楽曲のムードとテンポを取得します。
   "artist": "DragonForce",
   "image": "http://akamai-b.cdn.cddbp.net/...",
   "tempo": 190, // テンポ(BPM)
-  "mood":[{
+  "mood":{
     "id":"42958",
     "text":"アグレッシヴ"
-  },{
-    "id":"43032",
-    "text":"重厚"
   }]
 }
 ```
