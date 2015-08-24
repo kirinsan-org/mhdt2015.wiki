@@ -1,5 +1,10 @@
 - [API雑感](https://github.com/kirinsan-org/mhdt2015/wiki/API見てて思ったこと%E3%80%82)
 
+
+-----
+
+レコチョク賞ー。
+
 -----
 #### 基本的な流れ
 ##### 聴く人
